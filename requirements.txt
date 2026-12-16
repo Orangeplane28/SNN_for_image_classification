@@ -1,0 +1,8 @@
+torch>=2.2
+torchvision>=0.17
+snntorch>=0.9
+numpy>=1.26
+matplotlib>=3.8
+PyYAML>=6.0
+imageio>=2.34
+pytest>=8.0

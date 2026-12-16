@@ -1,0 +1,17 @@
+# Default MNIST configuration. Any field of snn.config.Config can be set here or
+# overridden on the command line with --set key=value.
+model: snn
+seed: 0
+
+data_dir: data
+val_size: 5000
+
+hidden: 1000
+beta: 0.95
+num_steps: 25
+encoding: direct
+
+epochs: 15
+batch_size: 128
+lr: 0.0005
+lr_patience: 2

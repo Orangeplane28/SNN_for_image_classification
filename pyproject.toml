@@ -1,0 +1,15 @@
+[project]
+name = "snn-mnist"
+version = "0.1.0"
+description = "Spiking neural network for MNIST classification with snntorch"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["snn"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
