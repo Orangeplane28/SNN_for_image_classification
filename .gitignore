@@ -5,7 +5,7 @@ __pycache__/
 .venv/
 venv/
 # MNIST download
-data/
+/data
 # Raw training output (checkpoints, per-epoch logs). Curated plots and tables live in results/.
 runs/
 .DS_Store
